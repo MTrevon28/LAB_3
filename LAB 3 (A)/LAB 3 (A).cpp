@@ -70,7 +70,7 @@ char get_letter_grade(int* average)
     {
         letter_grade = 'D';
     }
-    else if (*average > 60)
+    else if (*average < 60)
     {
         letter_grade = 'F';
     }
